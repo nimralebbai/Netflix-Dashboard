@@ -5,7 +5,7 @@ This project is an interactive Netflix Movies and TV Shows Dashboard developed u
 
 🖼️ Dashboard Preview
 
-!Netflix Dashboard
+![Netflix Dashboard](Netflix_Dashboard.png)
 
 📊 Dashboard Image Details
 
